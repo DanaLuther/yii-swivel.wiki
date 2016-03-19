@@ -1,4 +1,3 @@
-## Logging The Bucket Index
 Adding the Bucket Index of the user to your normal Yii logs could be invaluable in determining if there is a commonality behind certain bugs or bad user experiences (or between very good conversion rates etc.) However, because there are so many options for logging, and everyone will need to handle it differently, I didn't want to bog down the extension with a variety of classes, traits or behaviors. 
 
 Adding the bucket index to the logs is easily achieved by modifying your LogFilter, or by adding a new one if you don't have one currently.
