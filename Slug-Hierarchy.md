@@ -29,7 +29,7 @@ But, if I have two different options that I want to check, I will need to use bo
     | SideMenu.A   | 1,2                 |  <-- 20% of people will have new option A
     | SideMenu.B   | 3,4                 |  <-- 20% of people will have new option B
 ```
-Technically, in the above example, you could just assign 1,2,3,4 into SideMenu, but if you decide to add more option, and forget to add the other buckets to the parent level feature, they won't work.
+Technically, in the above example, you could just assign 1,2,3,4 into SideMenu, but if you decide to add more options, and forget to add the other buckets to the parent level feature, they won't work.
 ```
     | slug         | buckets             |
     | ------------ | ------------------- |
