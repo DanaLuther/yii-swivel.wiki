@@ -1,1 +1,2 @@
-[Zumba Swivel](https://github.com/zumba/swivel )
+[Zumba Swivel Official Repo](https://github.com/zumba/swivel )
+[Yii-Swivel Extension](http://www.yiiframework.com/extension/yii-swivel/)
