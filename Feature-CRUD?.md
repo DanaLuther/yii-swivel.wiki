@@ -1,0 +1,3 @@
+While it is not included, you can easily CRUD the `SwivelFeature` model to have access and manage the swivel features directly from within your application. Since the ways that people would implement that management are quite varied, I did not want to bloat the extension down with it.
+
+If you need assistance creating the CRUD - please check out the [Yii guide on Gii](http://www.yiiframework.com/doc/guide/1.1/en/topics.gii#using-gii)
