@@ -4,6 +4,10 @@ This plugin provides the necessary elements for using Swivel in a Yii 1.1+ Appli
 
 This plugin is based on the zumba/swivel-cake plugin.
 
+### Composer Installation
+This package is available for installation via composer:
+`composer require "dhluther/yii-swivel":"~1"`
+
 ### Configuration for Yii Component:
 
 By default, the component is assumed to be under the /protected/vendors/ directory, if your composer.json is under the
