@@ -21,7 +21,7 @@ class WebUser extends CWebUser
 ```
 Obviously, you won't want it to always return 1, but you can apply whatever logic you need within that method, or access the associated data from the user identity.
 
-For example, a solution that checks the session for the bucket index set, and if not found, will generate a new one while attempting to load the stored index value for the user if they're 
+For example, a solution that checks the session for the bucket index set, and if not found, will generate a new one while attempting to load the stored index value for the user if they're not a guest user.
 
 ```php
 class WebUser extends CWebUser
